@@ -77,10 +77,32 @@ run = ['layout floating', 'move-node-to-workspace 3']
 # run = ['move-node-to-workspace 3', 'fullscreen']
 
 # Communication apps: route to workspace 2
-# Outlook: keep left in the accordion layout
+# Discord: move past the other three communication apps to the far left
+[[on-window-detected]]
+if.app-id = 'com.hnc.Discord'
+run = [
+    'move-node-to-workspace 2',
+    'layout h_accordion',
+    'move --boundaries-action stop left',
+    'move --boundaries-action stop left',
+    'move --boundaries-action stop left',
+]
+
+# Outlook: move left, then restore Discord to the far left if it is open
 [[on-window-detected]]
 if.app-id = 'com.microsoft.Outlook'
-run = ['move-node-to-workspace 2', 'layout accordion', 'move left', 'move left']
+run = [
+    'move-node-to-workspace 2',
+    'layout accordion',
+    'move --boundaries-action stop left',
+    'move --boundaries-action stop left',
+    '''exec-and-forget aerospace list-windows --workspace 2 --app-bundle-id com.hnc.Discord --format '%{window-id}' |
+    while read -r window_id; do
+        while aerospace move --window-id "$window_id" --boundaries-action fail left; do
+            :
+        done
+    done''',
+]
 
 # Slack: keep the default accordion position
 [[on-window-detected]]
