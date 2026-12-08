@@ -23,11 +23,27 @@ Setup prints progress and errors in the terminal.
 
 ## macOS Apps
 
-- **Rex** uses `${XDG_CONFIG_HOME:-$HOME/.config}/rex`. After running `./setup.sh` on a new Mac, open Rex and run **Apply myterm Appearance** from the command palette (`Cmd+Shift+P`). This one-time step saves Gruvbox Dark, MesloLGS NF at 20 pt, and a block cursor in the local app settings. `Option+C` opens the fzf directory picker in Zsh.
+- **Rex** uses `${XDG_CONFIG_HOME:-$HOME/.config}/rex`. After running `./setup.sh` on a new Mac, open Rex and run **Apply myterm Appearance** from the command palette (`Cmd+Option+Shift+P`). This one-time step applies the saved Gruvbox Dark theme, font, cursor, color, and supported tab appearance settings. `rex/appearance-snapshot.json` records the exported macOS appearance preferences for reference, including values without a verified Rex action. It is not updated automatically.
 - **Karabiner-Elements** may request an administrator password for its keyboard driver. Open the app and follow its prompts for background services, extensions, and input permissions. Caps Lock acts as Escape when tapped and `Cmd+Option+Ctrl` when held.
 - **AeroSpace** needs Accessibility permission. Use separate Spaces for displays and disable Stage Manager.
 - **Vorssaint** prompts for the permissions needed by the utilities you select. Karabiner handles the Super key and AeroSpace handles window layout.
 - **Vivaldi** uses `Option+Cmd+H` for Hide Others by default. Change it in System Settings → Keyboard → Keyboard Shortcuts → App Shortcuts if it interferes with AeroSpace navigation.
+
+### Rex shortcuts
+
+| Shortcut | Action |
+| --- | --- |
+| `Cmd+Option+H/L` | Switch to the previous or next tab. |
+| `Cmd+Shift+T` | Close the current tab. |
+| `Ctrl+Cmd+T` | Split the current pane using Rex's automatic direction. |
+| `Ctrl+Cmd+Shift+H/J/K/L` | Move the current pane left, down, up, or right. |
+| `Ctrl+Cmd+H/J/K/L` | Focus the pane to the left, below, above, or right. |
+| `Ctrl+Cmd+Shift+T` | Close the current pane. |
+| `Ctrl+Cmd+W` | Move the current pane to a new tab. |
+| `Cmd+Option+Shift+P` | Open or close the command palette. |
+| `Cmd+H/J/K/L` | Move between Neovim splits. |
+| `Cmd+Y` | Accept a Neovim completion or Copilot suggestion. |
+| `Option+C` | Open the fzf directory picker in Zsh. |
 
 ### AeroSpace
 

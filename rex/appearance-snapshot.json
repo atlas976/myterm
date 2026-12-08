@@ -1,0 +1,23 @@
+{
+  "Workspace.activityGrouping": "priority",
+  "Workspace.appIcon": "shell",
+  "Workspace.appearance": "dark",
+  "Workspace.cursorShadersEnabled": false,
+  "Workspace.interfaceStyle": "blendTheme",
+  "Workspace.shellIconTheme": "default",
+  "Workspace.tabBarEdge": "bottom",
+  "Workspace.tabIconColorMode": "activeTabs",
+  "Workspace.tabIconCount": 3,
+  "Workspace.tabIconTintMode": "off",
+  "Workspace.tabStyle": "horizontal",
+  "Workspace.tabsFillAvailableSpace": false,
+  "Workspace.terminalCursorStyle": "block",
+  "Workspace.terminalFontName": "MesloLGS NF",
+  "Workspace.terminalFontPointSize": 20.0,
+  "Workspace.terminalFontStyle": "Bold",
+  "Workspace.terminalImproveTextContrast": true,
+  "Workspace.terminalUseThemePalette": false,
+  "Workspace.terminalUsesDisplayP3": false,
+  "Workspace.lightThemeID": "merino-light",
+  "darkTheme": "Gruvbox Dark"
+}
