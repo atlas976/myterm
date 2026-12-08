@@ -32,9 +32,3 @@ fi
 if [[ -f ~/.secrets ]]; then
   source ~/.secrets
 fi
-
-# --- FZF (Fuzzy Finder) ---
-# Enable fzf keybindings and auto-completion
-if command -v fzf &> /dev/null; then
-  eval "$(fzf --zsh)"
-fi

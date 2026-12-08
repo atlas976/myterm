@@ -75,7 +75,7 @@ install_packages() {
     local casks=()
 
     ensure_homebrew
-    for entry in git:git zsh:zsh neovim:nvim ripgrep:rg fd:fd fzf:fzf tree-sitter-cli:tree-sitter; do
+    for entry in git:git zsh:zsh neovim:nvim ripgrep:rg fd:fd tree-sitter-cli:tree-sitter; do
         if ! command -v "${entry#*:}" > /dev/null; then
             formulae+=("${entry%%:*}")
         fi
@@ -219,18 +219,20 @@ install_config() {
 
 install_configs() {
     local config="$HOME/.config"
-    local rex_config="${XDG_CONFIG_HOME:-$config}/rex"
+    local xdg_config="${XDG_CONFIG_HOME:-$config}"
+    local nvim_config="$xdg_config/nvim"
+    local rex_config="$xdg_config/rex"
     local skill
 
     echo "Installing dotfiles..."
     run_step "Create configuration directories" mkdir -p \
-        "$HOME/.local/bin" "$config/nvim" "$rex_config/themes" "$config/aerospace" \
+        "$HOME/.local/bin" "$nvim_config" "$rex_config/themes" "$config/aerospace" \
         "$config/karabiner/assets/complex_modifications" "$HOME/.codex/scripts" "$HOME/.agents/skills"
 
     install_config link "$REPO_DIR/zsh/.zshrc" "$HOME/.zshrc"
     install_config link "$REPO_DIR/zsh/.p10k.zsh" "$HOME/.p10k.zsh"
-    install_config link "$REPO_DIR/nvim/init.lua" "$config/nvim/init.lua"
-    install_config link "$REPO_DIR/nvim/lua" "$config/nvim/lua"
+    install_config link "$REPO_DIR/nvim/init.lua" "$nvim_config/init.lua"
+    install_config link "$REPO_DIR/nvim/lua" "$nvim_config/lua"
     install_config link "$REPO_DIR/rex/init.lua" "$rex_config/init.lua"
     install_config link "$REPO_DIR/rex/themes/Gruvbox Dark" "$rex_config/themes/Gruvbox Dark"
     install_config link "$REPO_DIR/aerospace/aerospace.toml" "$config/aerospace/aerospace.toml"

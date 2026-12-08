@@ -1,6 +1,6 @@
 # myterm
 
-A macOS dotfiles setup for Rex, Zsh, Neovim, AeroSpace, Karabiner-Elements, and Codex. It includes a Gruvbox Dark theme, Powerlevel10k, fzf, Meslo Nerd Font, and Vorssaint.
+A macOS dotfiles setup for Rex, Zsh, Neovim, AeroSpace, Karabiner-Elements, and Codex. It includes a Gruvbox Dark theme, Powerlevel10k, Meslo Nerd Font, and Vorssaint.
 
 ## Setup
 
@@ -43,7 +43,6 @@ Setup prints progress and errors in the terminal.
 | `Cmd+Option+Shift+P` | Open or close the command palette. |
 | `Cmd+H/J/K/L` | Move between Neovim splits. |
 | `Cmd+Y` | Accept a Neovim completion or Copilot suggestion. |
-| `Option+C` | Open the fzf directory picker in Zsh. |
 
 ### AeroSpace
 
@@ -90,7 +89,7 @@ Mason installs VHDL LS and VHDL Style Guide for VHDL diagnostics and formatting.
 
 ```toml
 [libraries]
-work.files = ["**/*.vhd", "**/*.vhdl"]
+project.files = ["**/*.vhd", "**/*.vhdl"]
 ```
 
 ## Verification

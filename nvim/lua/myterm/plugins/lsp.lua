@@ -29,6 +29,9 @@ return {
     { 'j-hui/fidget.nvim', opts = {} },
   },
   config = function()
+    local highlight_group = vim.api.nvim_create_augroup('myterm-lsp-highlight', { clear = true })
+    local highlight_method = 'textDocument/documentHighlight'
+
     vim.api.nvim_create_autocmd('LspAttach', {
       group = vim.api.nvim_create_augroup('myterm-lsp-attach', { clear = true }),
       callback = function(event)
@@ -39,30 +42,37 @@ return {
         map('grD', vim.lsp.buf.declaration, '[G]oto [D]eclaration')
 
         local client = vim.lsp.get_client_by_id(event.data.client_id)
-        if client and client:supports_method('textDocument/documentHighlight', event.buf) then
-          local highlight_augroup = vim.api.nvim_create_augroup('myterm-lsp-highlight', { clear = false })
+        if client and client:supports_method(highlight_method, event.buf) then
+          vim.api.nvim_clear_autocmds { group = highlight_group, buffer = event.buf }
 
           vim.api.nvim_create_autocmd({ 'CursorHold', 'CursorHoldI' }, {
             buffer = event.buf,
-            group = highlight_augroup,
+            group = highlight_group,
             callback = vim.lsp.buf.document_highlight,
           })
 
           vim.api.nvim_create_autocmd({ 'CursorMoved', 'CursorMovedI' }, {
             buffer = event.buf,
-            group = highlight_augroup,
+            group = highlight_group,
             callback = vim.lsp.buf.clear_references,
           })
 
           vim.api.nvim_create_autocmd('LspDetach', {
-            group = vim.api.nvim_create_augroup('myterm-lsp-detach', { clear = true }),
-            callback = function(event2)
-              vim.lsp.buf.clear_references()
-              vim.api.nvim_clear_autocmds { group = 'myterm-lsp-highlight', buffer = event2.buf }
+            buffer = event.buf,
+            group = highlight_group,
+            callback = function(detach)
+              -- The departing client can still be listed during LspDetach.
+              for _, remaining in ipairs(vim.lsp.get_clients { bufnr = detach.buf, method = highlight_method }) do
+                if remaining.id ~= detach.data.client_id then
+                  return
+                end
+              end
+
+              vim.lsp.util.buf_clear_references(detach.buf)
+              vim.api.nvim_clear_autocmds { group = highlight_group, buffer = detach.buf }
             end,
           })
         end
-
       end,
     })
 

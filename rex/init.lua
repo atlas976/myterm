@@ -1,12 +1,3 @@
--- Send Meta-C to the shell so the fzf directory picker works on macOS.
-rex.bind("alt+c", function()
-    local result, err = rex.block.call("com.superlogical.terminal", "write", { data = "\27c" })
-    if not result then
-        error(err)
-    end
-    return true
-end)
-
 rex.bind("cmd+alt+h", "client.tab.previous")
 rex.bind("cmd+alt+l", "client.tab.next")
 rex.bind("cmd+alt+shift+p", "client.palette.toggle")
