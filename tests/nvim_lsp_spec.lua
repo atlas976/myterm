@@ -77,6 +77,12 @@ check(
   'Lua language server settings should be preserved'
 )
 check(
+  configured_servers.lua_ls
+    and configured_servers.lua_ls.cmd[2] == '--logpath=' .. vim.fn.stdpath 'cache' .. '/lua-language-server/log'
+    and configured_servers.lua_ls.cmd[3] == '--metapath=' .. vim.fn.stdpath 'cache' .. '/lua-language-server/meta',
+  'Lua language server logs and metadata should be stored outside the Mason package directory'
+)
+check(
   mason_lspconfig_options and mason_lspconfig_options.automatic_enable == false,
   'mason-lspconfig automatic enable should be disabled to avoid default configs overriding custom configs'
 )

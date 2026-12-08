@@ -66,7 +66,7 @@ In Normal mode, mini.surround provides these commands. Follow each command with 
 
 For `sd`, `sr`, `sf`, `sF`, and `sh`, add `n` or `l` after the command to search for the next or previous surrounding.
 
-mini.ai extends text objects used with operators such as `d` and `c`. Use `a` or `i` for around or inside, `aa` or `ii` for the next object, and `al` or `il` for the previous object. For example, `di)` deletes inside parentheses and `cii)` changes the inside of the next parentheses. `g[` and `g]` move to the left or right edge of a text object.
+mini.ai extends text objects used with operators such as `d` and `c`. Use `a` or `i` for around or inside, `aa` or `ii` for the next object, and `al` or `il` for the previous object. For example, `di)` deletes inside parentheses and `cii)` changes the inside of the next parentheses.
 
 mini.pairs automatically completes matching brackets and quotes in Insert mode.
 

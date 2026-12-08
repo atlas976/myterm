@@ -5,6 +5,8 @@ return {
       mappings = {
         around_next = 'aa',
         inside_next = 'ii',
+        goto_left = '',
+        goto_right = '',
       },
       n_lines = 500,
     }
