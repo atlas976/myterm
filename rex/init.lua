@@ -7,12 +7,13 @@ rex.bind("alt+c", function()
     return true
 end)
 
--- Forward Command shortcuts as function keys for Neovim split navigation.
+-- Forward Command shortcuts as function keys for Neovim.
 for key, sequence in pairs({
     h = "\27[1;2P",
     j = "\27[1;2Q",
     k = "\27[1;2R",
     l = "\27[1;2S",
+    y = "\27[15;2~",
 }) do
     rex.bind("cmd+" .. key, function()
         local result, err = rex.block.call("com.superlogical.terminal", "write", { data = sequence })

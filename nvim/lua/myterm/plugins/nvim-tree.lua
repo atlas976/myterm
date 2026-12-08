@@ -5,7 +5,16 @@ return {
     { 'nvim-tree/nvim-web-devicons', enabled = vim.g.have_nerd_font },
   },
   keys = {
-    { '\\', '<cmd>NvimTreeToggle<CR>', desc = 'Toggle file tree' },
+    { '<leader>e', '<cmd>NvimTreeToggle<CR>', desc = 'Toggle file tree' },
+    {
+      '<leader>E',
+      function()
+        local tree = require('nvim-tree.api').tree
+        tree.open()
+        tree.toggle_help()
+      end,
+      desc = 'Toggle file tree help',
+    },
   },
   opts = {
     disable_netrw = true,

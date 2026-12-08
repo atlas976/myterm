@@ -9,12 +9,12 @@ return {
       hide_during_completion = true,
       debounce = 75,
       keymap = {
-        accept = '<C-l>',
+        accept = false,
         accept_word = false,
         accept_line = false,
         next = false,
         prev = false,
-        dismiss = '<C-]>',
+        dismiss = false,
       },
     },
     panel = {

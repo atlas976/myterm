@@ -1,3 +1,13 @@
+local function copilot_action(action)
+  return function()
+    local suggestion = package.loaded['copilot.suggestion']
+    if suggestion and suggestion.is_visible() then
+      suggestion[action]()
+      return true
+    end
+  end
+end
+
 return {
   'saghen/blink.cmp',
   event = 'VimEnter',
@@ -18,20 +28,10 @@ return {
   },
   opts = {
     keymap = {
-      preset = 'default',
-      ['<C-j>'] = { 'select_next', 'fallback_to_mappings' },
-      ['<C-k>'] = { 'select_prev', 'fallback_to_mappings' },
-      ['<Tab>'] = {
-        function(cmp)
-          if cmp.snippet_active() then
-            return cmp.accept()
-          end
-
-          return cmp.select_and_accept()
-        end,
-        'snippet_forward',
-        'fallback',
-      },
+      preset = 'none',
+      ['<Tab>'] = { 'select_next', copilot_action 'next', 'fallback' },
+      ['<Esc><Esc>'] = { 'cancel', copilot_action 'dismiss', 'fallback' },
+      ['<F17>'] = { 'select_and_accept', copilot_action 'accept', 'fallback' },
     },
     appearance = {
       nerd_font_variant = 'mono',

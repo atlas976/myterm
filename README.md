@@ -45,11 +45,30 @@ Hold Caps Lock and use `1–9` to switch workspaces or `H/J/K/L` to focus in a d
 
 ## Neovim
 
-- `\` toggles the file tree.
+- `<Space>e` toggles the file tree and `<Space>E` opens its shortcut help.
 - `<Space>sf` finds files, `<Space>sg` searches text, and `<Space><Space>` switches buffers.
 - `<Space>f` formats the current buffer.
+- For completion and Copilot suggestions, `Tab` selects the next suggestion, `Cmd+Y` accepts it, and `Esc Esc` dismisses it.
 - `:Lazy restore` installs the locked plugin versions.
-- Use `:mycp enable` to enable Copilot and `:mycp disable` to disable it. The setting persists across Neovim restarts. Use `:mycp toggle` to switch it and `:mycp status` to check it. For first-time authentication, run `:Copilot auth`. Press `Ctrl+L` to accept a suggestion.
+- Use `:mycp enable` to enable Copilot and `:mycp disable` to disable it. The setting persists across Neovim restarts. Use `:mycp toggle` to switch it and `:mycp status` to check it. For first-time authentication, run `:Copilot auth`.
+
+### mini.nvim shortcuts
+
+In Normal mode, mini.surround provides these commands. Follow each command with the relevant text object or surrounding character.
+
+| Shortcut | Action |
+| --- | --- |
+| `sa` | Add a surrounding, for example `saiw)` wraps the current word in parentheses. |
+| `sd` | Delete a surrounding, for example `sd)` removes surrounding parentheses. |
+| `sr` | Replace a surrounding, for example `sr)"` changes parentheses to double quotes. |
+| `sf` / `sF` | Find a surrounding to the right / left. |
+| `sh` | Highlight a surrounding. |
+
+For `sd`, `sr`, `sf`, `sF`, and `sh`, add `n` or `l` after the command to search for the next or previous surrounding.
+
+mini.ai extends text objects used with operators such as `d` and `c`. Use `a` or `i` for around or inside, `aa` or `ii` for the next object, and `al` or `il` for the previous object. For example, `di)` deletes inside parentheses and `cii)` changes the inside of the next parentheses. `g[` and `g]` move to the left or right edge of a text object.
+
+mini.pairs automatically completes matching brackets and quotes in Insert mode.
 
 Mason installs VHDL LS and VHDL Style Guide for VHDL diagnostics and formatting. VHDL Style Guide requires Python 3 with pip and venv support. For cross-file analysis, add a `vhdl_ls.toml` file at the project root and map sources to libraries.
 
