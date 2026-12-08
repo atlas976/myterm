@@ -19,6 +19,10 @@ Setup installs Homebrew when needed and installs missing tools. It links the dot
 
 Powerlevel10k is installed at a pinned commit when absent. Existing installations are reused. The Codex setup applies `codex/config.toml`, links the global instructions and safe commit helper, and installs the repository's skills. A fresh setup creates a private `~/.secrets` template. Existing secrets paths stay untouched.
 
+Zoxide remembers directories you visit. Use `z myterm` or `z code` to jump to a matching directory after visiting it.
+
+Zsh saves and shares command history between shells. Press `Ctrl+R` to search it. Autosuggestions show a matching previous command while typing; press the right arrow to accept it.
+
 Setup prints progress and errors in the terminal.
 
 ## macOS Apps

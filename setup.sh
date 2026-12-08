@@ -75,13 +75,16 @@ install_packages() {
     local casks=()
 
     ensure_homebrew
-    for entry in git:git zsh:zsh neovim:nvim ripgrep:rg fd:fd tree-sitter-cli:tree-sitter; do
+    for entry in git:git zsh:zsh neovim:nvim ripgrep:rg fd:fd tree-sitter-cli:tree-sitter zoxide:zoxide; do
         if ! command -v "${entry#*:}" > /dev/null; then
             formulae+=("${entry%%:*}")
         fi
     done
     if ! brew list --formula --versions node > /dev/null 2>&1; then
         formulae+=(node)
+    fi
+    if ! brew list --formula --versions zsh-autosuggestions > /dev/null 2>&1; then
+        formulae+=(zsh-autosuggestions)
     fi
 
     for entry in rex-app:rex nikitabobko/tap/aerospace:aerospace karabiner-elements:karabiner_cli; do

@@ -36,9 +36,10 @@ jobs:
 
       - name: Verify installed packages and configs
         run: |
-          for tool in nvim node npm rg fd tree-sitter rex aerospace karabiner_cli; do
+          for tool in nvim node npm rg fd tree-sitter zoxide rex aerospace karabiner_cli; do
             command -v "$tool"
           done
+          brew list --formula --versions zsh-autosuggestions
           brew list --cask --versions rex-app karabiner-elements vorssaint font-meslo-lg-nerd-font
           rex config check "${XDG_CONFIG_HOME:-$HOME/.config}/rex/init.lua"
           jq empty karabiner/karabiner.json nvim/lazy-lock.json

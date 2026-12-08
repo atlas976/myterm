@@ -50,6 +50,7 @@ case "$1" in
             case "$package" in
                 --cask) ;;
                 tree-sitter-cli) ln -s /usr/bin/true "$TEST_DIR/bin/tree-sitter" ;;
+                zoxide) ln -s /usr/bin/true "$TEST_DIR/bin/zoxide" ;;
                 karabiner-elements) ln -s /usr/bin/true "$TEST_DIR/bin/karabiner_cli" ;;
                 *) touch "$TEST_DIR/installed/$package" ;;
             esac
@@ -70,7 +71,7 @@ run_setup() {
 
 echo "TEST: dry run leaves home and packages untouched"
 run_setup "$TEST_DIR/dry" "" --dry-run > "$TEST_DIR/dry.log"
-grep -Fq 'Would run: brew install tree-sitter-cli' "$TEST_DIR/dry.log"
+grep -Fq 'Would run: brew install tree-sitter-cli zoxide zsh-autosuggestions' "$TEST_DIR/dry.log"
 grep -Fq 'Would run: brew install --cask karabiner-elements font-meslo-lg-nerd-font' "$TEST_DIR/dry.log"
 test ! -e "$TEST_DIR/dry"
 test ! -e "$TEST_DIR/brew.log"
