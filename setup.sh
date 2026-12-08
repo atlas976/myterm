@@ -87,7 +87,7 @@ install_packages() {
         formulae+=(zsh-autosuggestions)
     fi
 
-    for entry in rex-app:rex nikitabobko/tap/aerospace:aerospace karabiner-elements:karabiner_cli; do
+    for entry in rex-app:rex nikitabobko/tap/aerospace:aerospace karabiner-elements:karabiner_cli codex:codex; do
         if ! command -v "${entry#*:}" > /dev/null; then
             casks+=("${entry%%:*}")
         fi
@@ -97,6 +97,10 @@ install_packages() {
             casks+=("$entry")
         fi
     done
+    if [ ! -d /Applications/Vivaldi.app ] && [ ! -d "$HOME/Applications/Vivaldi.app" ] \
+        && ! brew list --cask --versions vivaldi > /dev/null 2>&1; then
+        casks+=(vivaldi)
+    fi
 
     if [ "${#formulae[@]}" -gt 0 ]; then
         run_step "Install Homebrew packages" brew install "${formulae[@]}"

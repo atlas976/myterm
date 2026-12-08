@@ -23,6 +23,9 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Refresh Homebrew on the runner
+        run: brew update
+
       - name: Lint setup
         run: |
           brew install jq lua shellcheck
@@ -36,13 +39,14 @@ jobs:
 
       - name: Verify installed packages and configs
         run: |
-          for tool in nvim node npm rg fd tree-sitter zoxide rex aerospace karabiner_cli; do
+          for tool in nvim node npm rg fd tree-sitter zoxide rex aerospace karabiner_cli codex; do
             command -v "$tool"
           done
           brew list --formula --versions zsh-autosuggestions
           brew list --cask --versions rex-app karabiner-elements vorssaint font-meslo-lg-nerd-font
+          test -d /Applications/Vivaldi.app || test -d "$HOME/Applications/Vivaldi.app"
           rex config check "${XDG_CONFIG_HOME:-$HOME/.config}/rex/init.lua"
-          jq empty karabiner/karabiner.json nvim/lazy-lock.json
+          jq empty karabiner/karabiner.json nvim/lazy-lock.json vivaldi/settings-snapshot.json
           find nvim rex -name '*.lua' -exec luac -p {} +
           zsh -n zsh/.zshrc
           zsh -n zsh/.p10k.zsh

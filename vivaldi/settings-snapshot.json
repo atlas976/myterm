@@ -1,0 +1,874 @@
+{
+  "macos_menu_shortcuts": {
+    "Hide Others": "@~$↑"
+  },
+  "profile_preferences": {
+    "vivaldi": {
+      "actions": [
+        {
+          "COMMAND_ADD_BOOKMARK": {
+            "shortcuts": [
+              "meta+d"
+            ]
+          },
+          "COMMAND_APPEND_SELECTION_TO_NOTE": {
+            "shortcuts": []
+          },
+          "COMMAND_CLIPBOARD_COPY": {
+            "shortcuts": [
+              "meta+c"
+            ]
+          },
+          "COMMAND_CLIPBOARD_CUT": {
+            "shortcuts": [
+              "meta+x"
+            ]
+          },
+          "COMMAND_CLIPBOARD_PASTE": {
+            "shortcuts": [
+              "meta+v"
+            ]
+          },
+          "COMMAND_CLIPBOARD_PASTE_AS_PLAIN_TEXT_OR_PASTE_AND_GO": {
+            "shortcuts": [
+              "shift+meta+v"
+            ]
+          },
+          "COMMAND_CLIPBOARD_REDO": {
+            "shortcuts": [
+              "shift+meta+z"
+            ]
+          },
+          "COMMAND_CLIPBOARD_SELECT_ALL": {
+            "shortcuts": [
+              "meta+a"
+            ]
+          },
+          "COMMAND_CLIPBOARD_UNDO": {
+            "shortcuts": [
+              "meta+z"
+            ]
+          },
+          "COMMAND_CLOSE_TAB": {
+            "shortcuts": [
+              "shift+meta+t"
+            ]
+          },
+          "COMMAND_CLOSE_WINDOW": {
+            "shortcuts": [
+              "shift+meta+n"
+            ]
+          },
+          "COMMAND_COPY_SELECTION_TO_NOTE": {
+            "shortcuts": [
+              "alt+meta+c"
+            ]
+          },
+          "COMMAND_DEVELOPER_TOOLS": {
+            "shortcuts": [
+              "alt+meta+i"
+            ]
+          },
+          "COMMAND_DEVTOOLS_INSPECTOR": {
+            "shortcuts": []
+          },
+          "COMMAND_FIND_IN_PAGE": {
+            "shortcuts": [
+              "meta+f",
+              "."
+            ]
+          },
+          "COMMAND_FIND_NEXT_IN_PAGE": {
+            "shortcuts": [
+              "shift+meta+f"
+            ]
+          },
+          "COMMAND_GO_TO_PARENT_DIRECTORY": {
+            "shortcuts": []
+          },
+          "COMMAND_HIBERNATE_INACTIVE_WORKSPACES": {
+            "shortcuts": []
+          },
+          "COMMAND_HIDE_OTHERS": {
+            "shortcuts": [
+              "alt+meta+h"
+            ]
+          },
+          "COMMAND_HIDE_VIVALDI": {
+            "shortcuts": [
+              "meta+h"
+            ]
+          },
+          "COMMAND_MAIL_COMPOSER_CHOOSE_ATTACHMENTS": {
+            "shortcuts": []
+          },
+          "COMMAND_MAIL_COMPOSER_DELETE_DRAFT": {
+            "shortcuts": []
+          },
+          "COMMAND_MAIL_COMPOSER_DOCK": {
+            "shortcuts": []
+          },
+          "COMMAND_MAIL_COMPOSER_UNDOCK": {
+            "shortcuts": []
+          },
+          "COMMAND_MAIL_SHOW_MAIL_INFO": {
+            "shortcuts": []
+          },
+          "COMMAND_MAIL_SHOW_QUICK_REPLY": {
+            "shortcuts": []
+          },
+          "COMMAND_MAIN_TOGGLE_ADDRESS_BAR": {
+            "shortcuts": []
+          },
+          "COMMAND_MAIN_TOGGLE_PANEL_TOGGLE": {
+            "shortcuts": []
+          },
+          "COMMAND_MAIN_TOGGLE_TAB_BAR": {
+            "shortcuts": []
+          },
+          "COMMAND_MAIN_TOGGLE_UI": {
+            "shortcuts": []
+          },
+          "COMMAND_MAIN_TOGGLE_UI_AUTOHIDE": {
+            "shortcuts": [
+              "meta+f10"
+            ]
+          },
+          "COMMAND_MAIN_ZOOM_DOUBLE": {
+            "shortcuts": [
+              "8",
+              "numpad8"
+            ]
+          },
+          "COMMAND_MAIN_ZOOM_HALF": {
+            "shortcuts": [
+              "7",
+              "numpad7"
+            ]
+          },
+          "COMMAND_MAIN_ZOOM_IN": {
+            "shortcuts": [
+              "meta++",
+              "0",
+              "+"
+            ]
+          },
+          "COMMAND_MAIN_ZOOM_OUT": {
+            "shortcuts": [
+              "meta+-",
+              "9",
+              "-"
+            ]
+          },
+          "COMMAND_MANAGE_PEOPLE": {
+            "shortcuts": []
+          },
+          "COMMAND_NEW_GUEST_WINDOW": {
+            "shortcuts": []
+          },
+          "COMMAND_NEW_PRIVATE_WINDOW": {
+            "shortcuts": [
+              "shift+meta+p"
+            ]
+          },
+          "COMMAND_NEW_TAB": {
+            "shortcuts": [
+              "meta+t"
+            ]
+          },
+          "COMMAND_NEW_TAB_OUTSIDE_GROUP": {
+            "shortcuts": []
+          },
+          "COMMAND_NEW_WINDOW": {
+            "shortcuts": [
+              "meta+n"
+            ]
+          },
+          "COMMAND_OPEN_PAGE": {
+            "shortcuts": [
+              "meta+o"
+            ]
+          },
+          "COMMAND_PAGE_BACK": {
+            "shortcuts": [
+              "backspace",
+              "z"
+            ]
+          },
+          "COMMAND_PAGE_REFRESH": {
+            "shortcuts": [
+              "meta+r"
+            ]
+          },
+          "COMMAND_PAGE_RELOAD_NOCACHE": {
+            "shortcuts": [
+              "shift+meta+r"
+            ]
+          },
+          "COMMAND_QUIT_MAC_MAYBE_WARN": {
+            "shortcuts": [
+              "meta+q"
+            ]
+          },
+          "COMMAND_READERVIEW_TOGGLE": {
+            "shortcuts": []
+          },
+          "COMMAND_SAVE_PAGE": {
+            "shortcuts": [
+              "meta+s"
+            ]
+          },
+          "COMMAND_SHOW_HELP": {
+            "shortcuts": [
+              "shift+meta+?"
+            ]
+          },
+          "COMMAND_SHOW_KEYBOARDSHORTCUTS": {
+            "shortcuts": [
+              "alt+meta+f"
+            ]
+          },
+          "COMMAND_SHOW_NEXT_PANEL": {
+            "shortcuts": [
+              "alt+meta+j"
+            ]
+          },
+          "COMMAND_SHOW_PREVIOUS_PANEL": {
+            "shortcuts": [
+              "alt+meta+k"
+            ]
+          },
+          "COMMAND_SHOW_QUICK_COMMANDS": {
+            "shortcuts": [
+              "alt+meta+e"
+            ]
+          },
+          "COMMAND_SHOW_SETTINGS": {
+            "shortcuts": [
+              "meta+,"
+            ]
+          },
+          "COMMAND_SHOW_WORKSPACE_MENU": {
+            "shortcuts": []
+          },
+          "COMMAND_SPATNAV_DOWN": {
+            "shortcuts": [
+              "shift+down",
+              "s"
+            ]
+          },
+          "COMMAND_SPATNAV_LEFT": {
+            "shortcuts": [
+              "shift+left",
+              "a"
+            ]
+          },
+          "COMMAND_SPATNAV_RIGHT": {
+            "shortcuts": [
+              "shift+right",
+              "d"
+            ]
+          },
+          "COMMAND_SPATNAV_UP": {
+            "shortcuts": [
+              "shift+up",
+              "w"
+            ]
+          },
+          "COMMAND_STOP_PAGE": {
+            "shortcuts": [
+              "esc"
+            ]
+          },
+          "COMMAND_TAB_REOPEN_RECENTLY_CLOSED": {
+            "shortcuts": [
+              "meta+z"
+            ]
+          },
+          "COMMAND_TAB_STACK_TILE_HORIZONTAL": {
+            "shortcuts": [
+              "meta+f8"
+            ]
+          },
+          "COMMAND_TAB_STACK_TILE_VERTICAL": {
+            "shortcuts": [
+              "meta+f9"
+            ]
+          },
+          "COMMAND_TAB_SWITCH_1": {
+            "shortcuts": [
+              "meta+1"
+            ]
+          },
+          "COMMAND_TAB_SWITCH_2": {
+            "shortcuts": [
+              "meta+2"
+            ]
+          },
+          "COMMAND_TAB_SWITCH_3": {
+            "shortcuts": [
+              "meta+3"
+            ]
+          },
+          "COMMAND_TAB_SWITCH_4": {
+            "shortcuts": [
+              "meta+4"
+            ]
+          },
+          "COMMAND_TAB_SWITCH_5": {
+            "shortcuts": [
+              "meta+5"
+            ]
+          },
+          "COMMAND_TAB_SWITCH_6": {
+            "shortcuts": [
+              "meta+6"
+            ]
+          },
+          "COMMAND_TAB_SWITCH_7": {
+            "shortcuts": [
+              "meta+7"
+            ]
+          },
+          "COMMAND_TAB_SWITCH_8": {
+            "shortcuts": [
+              "meta+8"
+            ]
+          },
+          "COMMAND_TAB_SWITCH_BACK_HISTORY": {
+            "shortcuts": [
+              "3",
+              "numpad3"
+            ]
+          },
+          "COMMAND_TAB_SWITCH_BACK_ORDER": {
+            "shortcuts": [
+              "1",
+              "alt+meta+h"
+            ]
+          },
+          "COMMAND_TAB_SWITCH_FORWARD_HISTORY": {
+            "shortcuts": [
+              "4",
+              "numpad4",
+              "alt+meta+b"
+            ]
+          },
+          "COMMAND_TAB_SWITCH_FORWARD_ORDER": {
+            "shortcuts": [
+              "2",
+              "alt+meta+l"
+            ]
+          },
+          "COMMAND_TAB_SWITCH_LAST": {
+            "shortcuts": [
+              "meta+9"
+            ]
+          },
+          "COMMAND_TAB_THUMBNAIL": {
+            "shortcuts": []
+          },
+          "COMMAND_TAB_TRANSLATE_PAGE": {
+            "shortcuts": []
+          },
+          "COMMAND_TAB_VIEW_PAGE_SOURCE": {
+            "shortcuts": [
+              "meta+u"
+            ]
+          },
+          "COMMAND_TOGGLE_AUTO_HIDE_ADDRESS_BAR": {
+            "shortcuts": []
+          },
+          "COMMAND_TOGGLE_AUTO_HIDE_BOOKMARK_BAR": {
+            "shortcuts": []
+          },
+          "COMMAND_TOGGLE_AUTO_HIDE_BOTTOM": {
+            "shortcuts": []
+          },
+          "COMMAND_TOGGLE_AUTO_HIDE_LEFT": {
+            "shortcuts": []
+          },
+          "COMMAND_TOGGLE_AUTO_HIDE_PANEL": {
+            "shortcuts": []
+          },
+          "COMMAND_TOGGLE_AUTO_HIDE_RIGHT": {
+            "shortcuts": []
+          },
+          "COMMAND_TOGGLE_AUTO_HIDE_STATUS_BAR": {
+            "shortcuts": []
+          },
+          "COMMAND_TOGGLE_AUTO_HIDE_TAB_BAR": {
+            "shortcuts": []
+          },
+          "COMMAND_TOGGLE_AUTO_HIDE_TOP": {
+            "shortcuts": []
+          },
+          "COMMAND_TOGGLE_CARET_BROWSING": {
+            "shortcuts": [
+              "shift+f7"
+            ]
+          },
+          "COMMAND_TOGGLE_FORCE_DARK_MODE": {
+            "shortcuts": []
+          },
+          "COMMAND_TOGGLE_IMAGES": {
+            "shortcuts": []
+          },
+          "COMMAND_TOGGLE_MENU_POSITION": {
+            "shortcuts": []
+          },
+          "COMMAND_TOGGLE_PANEL": {
+            "shortcuts": [
+              "alt+meta+p"
+            ]
+          },
+          "COMMAND_WORKSPACE_SWITCH_1": {
+            "shortcuts": [
+              "ctrl+shift+1"
+            ]
+          },
+          "COMMAND_WORKSPACE_SWITCH_10": {
+            "shortcuts": []
+          },
+          "COMMAND_WORKSPACE_SWITCH_2": {
+            "shortcuts": [
+              "ctrl+shift+2"
+            ]
+          },
+          "COMMAND_WORKSPACE_SWITCH_3": {
+            "shortcuts": [
+              "ctrl+shift+3"
+            ]
+          },
+          "COMMAND_WORKSPACE_SWITCH_4": {
+            "shortcuts": [
+              "ctrl+shift+4"
+            ]
+          },
+          "COMMAND_WORKSPACE_SWITCH_5": {
+            "shortcuts": [
+              "ctrl+shift+5"
+            ]
+          },
+          "COMMAND_WORKSPACE_SWITCH_6": {
+            "shortcuts": [
+              "ctrl+shift+6"
+            ]
+          },
+          "COMMAND_WORKSPACE_SWITCH_7": {
+            "shortcuts": [
+              "ctrl+shift+7"
+            ]
+          },
+          "COMMAND_WORKSPACE_SWITCH_8": {
+            "shortcuts": [
+              "ctrl+shift+8"
+            ]
+          },
+          "COMMAND_WORKSPACE_SWITCH_9": {
+            "shortcuts": [
+              "ctrl+shift+9"
+            ]
+          }
+        }
+      ],
+      "address_bar": {
+        "position": 0,
+        "search": {
+          "display": 1,
+          "show_favicon": false
+        },
+        "show_full_url": false,
+        "show_qr_generator": false,
+        "visible": true
+      },
+      "appearance": {
+        "density": false,
+        "disable_title_bar": true,
+        "range_buttons": false
+      },
+      "auto_hide": {
+        "enabled": false
+      },
+      "bookmarks": {
+        "bar": {
+          "display": 1,
+          "position": 1,
+          "visible": false
+        }
+      },
+      "keyboard": {
+        "shortcuts": {
+          "browser_priority_list": [
+            "meta+t",
+            "meta+w",
+            "meta+n",
+            "shift+meta+t",
+            "shift+meta+n",
+            "shift+meta+w",
+            "alt+meta+h"
+          ]
+        },
+        "tab_to_all": 0
+      },
+      "menu": {
+        "compact": true
+      },
+      "panels": {
+        "as_overlay": {
+          "auto_close": false,
+          "enabled": true
+        },
+        "elements": [
+          {
+            "id": "PanelBookmarks",
+            "resizable": false,
+            "width": 480.186
+          },
+          {
+            "id": "PanelReadingList",
+            "resizable": false,
+            "width": -1
+          },
+          {
+            "id": "PanelDownloads",
+            "resizable": false,
+            "width": 480.186
+          },
+          {
+            "id": "PanelHistory",
+            "resizable": false,
+            "width": -1
+          },
+          {
+            "id": "PanelNotes",
+            "resizable": false,
+            "width": -1
+          },
+          {
+            "id": "PanelWindow",
+            "resizable": false,
+            "width": 503
+          },
+          {
+            "id": "PanelTranslate",
+            "resizable": false,
+            "width": -1
+          },
+          {
+            "id": "PanelMail",
+            "resizable": false,
+            "width": -1
+          },
+          {
+            "id": "PanelCalendar",
+            "resizable": false,
+            "width": -1
+          },
+          {
+            "id": "PanelTasks",
+            "resizable": false,
+            "width": -1
+          },
+          {
+            "id": "PanelFeeds",
+            "resizable": false,
+            "width": -1
+          },
+          {
+            "id": "PanelContacts",
+            "resizable": false,
+            "width": -1
+          },
+          {
+            "id": "PanelSession",
+            "resizable": false,
+            "width": -1
+          }
+        ],
+        "position": 1,
+        "show_close_button": false,
+        "show_folder_badge": true,
+        "show_toggle": false,
+        "window_defaults": {
+          "barVisible": false,
+          "contentVisible": false,
+          "selectedPanel": "PanelDownloads",
+          "width": 480.186
+        }
+      },
+      "settings": {
+        "in_tab": true,
+        "mono_icons": false
+      },
+      "startpage": {
+        "navigation": 2,
+        "navigation_shorcuts": false,
+        "speed_dial": {
+          "add_button_visible": false,
+          "controls_visible": false,
+          "delete_visible": false,
+          "favicon_visible": true,
+          "size": 0,
+          "titles_visible": 2
+        }
+      },
+      "status_bar": {
+        "display": 2,
+        "minimized": 1
+      },
+      "tabs": {
+        "active_min_size": 60,
+        "align_next": true,
+        "at_edge": false,
+        "bar": {
+          "height": 150,
+          "position": 3,
+          "width": 182
+        },
+        "close_button_permanent": false,
+        "dim_hibernated": false,
+        "horizontal_scrolling": false,
+        "page_load_info": 3,
+        "show_close_button": false,
+        "stacking": {
+          "prefer_dotted": true
+        },
+        "thumbnails": false,
+        "tiling": {
+          "collapse_border": false
+        },
+        "visual_switch": {
+          "enable": true
+        }
+      },
+      "theme": {
+        "dim_blurred": false,
+        "schedule": {
+          "o_s": {
+            "dark": "1ad59ee4-2dfc-4ec8-aed1-973b78c74158",
+            "light": "Vivaldi1"
+          }
+        }
+      },
+      "themes": {
+        "current_buttons": "d1bd8193-3c45-4159-bbfa-3aa72eb2e827",
+        "current_private": "cdf375c7-4879-41b1-abb5-b455ffad3aba",
+        "prefer_custom_buttons": true,
+        "user": [
+          {
+            "accentFromPage": false,
+            "accentOnWindow": true,
+            "accentSaturationLimit": 1,
+            "alpha": 0.85,
+            "backgroundPosition": "stretch",
+            "backgroundSource": "",
+            "blur": 5,
+            "colorAccentBg": "#1a1a1a",
+            "colorBg": "#212226",
+            "colorFg": "#edeee7",
+            "colorHighlightBg": "#eae5c8",
+            "colorWindowBg": "#1D1E21",
+            "contrast": -3,
+            "dimBlurred": false,
+            "engineVersion": 1,
+            "id": "cdf375c7-4879-41b1-abb5-b455ffad3aba",
+            "name": "Dark Personal",
+            "preferSystemAccent": false,
+            "radius": 14,
+            "simpleScrollbar": true,
+            "transparencyTabBar": false,
+            "transparencyTabs": false,
+            "version": 1
+          },
+          {
+            "accentFromPage": false,
+            "accentOnWindow": true,
+            "accentSaturationLimit": 1,
+            "alpha": 0.95,
+            "backgroundPosition": "stretch",
+            "blur": 0,
+            "colorAccentBg": "#3c3836",
+            "colorBg": "#282828",
+            "colorFg": "#928374",
+            "colorHighlightBg": "#98971a",
+            "colorWindowBg": "#edeef2",
+            "contrast": 1,
+            "dimBlurred": false,
+            "engineVersion": 1,
+            "id": "93ced113-e81e-4104-889d-6c31e1b4fbb1",
+            "name": "Gruvbox - Redux",
+            "preferSystemAccent": false,
+            "radius": 4,
+            "simpleScrollbar": false,
+            "transparencyTabBar": false,
+            "transparencyTabs": false,
+            "version": 1
+          },
+          {
+            "accentFromPage": true,
+            "accentOnWindow": true,
+            "accentSaturationLimit": 1,
+            "alpha": 0.9,
+            "backgroundPosition": "stretch",
+            "blur": 5,
+            "colorAccentBg": "#351c54",
+            "colorBg": "#000000",
+            "colorFg": "#CDD6F4",
+            "colorHighlightBg": "#cba6f7",
+            "colorWindowBg": "#000000",
+            "contrast": 0,
+            "dimBlurred": false,
+            "engineVersion": 1,
+            "id": "a01fbd44-12b4-4424-9632-d95c25d27bab",
+            "name": "Catppuccinzin",
+            "preferSystemAccent": false,
+            "radius": 5,
+            "simpleScrollbar": false,
+            "transparencyTabBar": true,
+            "transparencyTabs": true,
+            "version": 1
+          },
+          {
+            "accentFromPage": false,
+            "accentOnWindow": false,
+            "accentSaturationLimit": 1,
+            "alpha": 0.92,
+            "backgroundPosition": "stretch",
+            "blur": 5,
+            "colorAccentBg": "#303446",
+            "colorBg": "#24273a",
+            "colorFg": "#CAD3F5",
+            "colorHighlightBg": "#EED49F",
+            "colorWindowBg": "#1E2030",
+            "contrast": 0,
+            "dimBlurred": false,
+            "engineVersion": 1,
+            "id": "bcb43159-a94a-46e0-bda4-81a212ecd17c",
+            "name": "Catppuccin Macchiato Yellow",
+            "preferSystemAccent": false,
+            "radius": 4,
+            "simpleScrollbar": false,
+            "transparencyTabBar": false,
+            "transparencyTabs": true,
+            "version": 2
+          },
+          {
+            "accentFromPage": false,
+            "accentOnWindow": true,
+            "accentSaturationLimit": 1,
+            "alpha": 0.9,
+            "backgroundPosition": "stretch",
+            "blur": 5,
+            "colorAccentBg": "#351c54",
+            "colorBg": "#000000",
+            "colorFg": "#CDD6F4",
+            "colorHighlightBg": "#786293",
+            "colorWindowBg": "#000000",
+            "contrast": -2,
+            "dimBlurred": false,
+            "engineVersion": 1,
+            "id": "1ad59ee4-2dfc-4ec8-aed1-973b78c74158",
+            "name": "Catppuccinzin MyOwn",
+            "preferSystemAccent": false,
+            "radius": 5,
+            "simpleScrollbar": false,
+            "transparencyTabBar": true,
+            "transparencyTabs": true,
+            "version": 1
+          },
+          {
+            "accentFromPage": false,
+            "accentOnWindow": true,
+            "accentSaturationLimit": 1,
+            "alpha": 1,
+            "backgroundPosition": "stretch",
+            "blur": 0,
+            "colorAccentBg": "#4b4c53",
+            "colorBg": "#2e2f37",
+            "colorFg": "#d3d9e3",
+            "colorHighlightBg": "#6590fd",
+            "colorWindowBg": "#1D1E21",
+            "contrast": 0,
+            "dimBlurred": false,
+            "engineVersion": 1,
+            "id": "Dark-user-copy",
+            "name": "Dark (modified)",
+            "preferSystemAccent": false,
+            "radius": 14,
+            "simpleScrollbar": true,
+            "transparencyTabBar": false,
+            "transparencyTabs": false,
+            "version": 1
+          },
+          {
+            "accentFromPage": false,
+            "accentOnWindow": true,
+            "accentSaturationLimit": 1,
+            "alpha": 0.75,
+            "backgroundPosition": "stretch",
+            "blur": 0,
+            "colorAccentBg": "#404040",
+            "colorBg": "#2f2f2f",
+            "colorFg": "#dbdbdb",
+            "colorHighlightBg": "#579c8e",
+            "colorWindowBg": "#1D1E21",
+            "contrast": 2,
+            "engineVersion": 1,
+            "id": "d1bd8193-3c45-4159-bbfa-3aa72eb2e827",
+            "name": "Issuna",
+            "preferSystemAccent": false,
+            "radius": 4,
+            "transparencyTabBar": false,
+            "transparencyTabs": false,
+            "version": 1
+          }
+        ]
+      },
+      "toolbars": {
+        "navigation": [
+          "Back",
+          "Forward",
+          "Reload",
+          "AddressField",
+          "Extensions"
+        ],
+        "panel": [
+          "PanelBookmarks",
+          "PanelReadingList",
+          "PanelWindow",
+          "Divider",
+          "PanelDownloads",
+          "PanelTranslate",
+          "PanelHistory",
+          "Divider",
+          "PanelMail",
+          "PanelContacts",
+          "PanelCalendar",
+          "PanelTasks",
+          "PanelFeeds",
+          "PanelWeb",
+          "FlexibleSpacer"
+        ],
+        "status": [
+          "StatusInfo"
+        ],
+        "tabbar_after": [
+          "Divider",
+          "NewTab",
+          "FlexibleSpacer"
+        ],
+        "tabbar_before": [
+          "WorkspaceButton",
+          "Divider"
+        ]
+      }
+    },
+    "webkit": {
+      "webprefs": {
+        "force_dark_mode_enabled": false
+      }
+    }
+  },
+  "vivaldi_version": "8.3.4191.52"
+}

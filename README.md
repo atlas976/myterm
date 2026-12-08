@@ -17,7 +17,7 @@ cd myterm
 
 Setup installs Homebrew when needed and installs missing tools. It links the dotfiles into your home directory and backs up replaced files and symlinks with a `.backup` suffix. Karabiner and Codex settings are copied. Identical configurations are reused on rerun. Keep the checkout in place so the links continue to work.
 
-Powerlevel10k is installed at a pinned commit when absent. Existing installations are reused. The Codex setup applies `codex/config.toml`, links the global instructions and safe commit helper, and installs the repository's skills. A fresh setup creates a private `~/.secrets` template. Existing secrets paths stay untouched.
+Powerlevel10k is installed at a pinned commit when absent. Existing installations are reused. Setup installs the Codex CLI through Homebrew when needed, applies `codex/config.toml`, links the global instructions and safe commit helper, and installs the repository's skills. A fresh setup creates a private `~/.secrets` template. Existing secrets paths stay untouched.
 
 Zoxide remembers directories you visit. Use `z myterm` or `z code` to jump to a matching directory after visiting it.
 
@@ -31,7 +31,7 @@ Setup prints progress and errors in the terminal.
 - **Karabiner-Elements** may request an administrator password for its keyboard driver. Open the app and follow its prompts for background services, extensions, and input permissions. Caps Lock acts as Escape when tapped and `Cmd+Option+Ctrl` when held.
 - **AeroSpace** needs Accessibility permission. Use separate Spaces for displays and disable Stage Manager.
 - **Vorssaint** prompts for the permissions needed by the utilities you select. Karabiner handles the Super key and AeroSpace handles window layout.
-- **Vivaldi** uses `Option+Cmd+H` for Hide Others by default. Change it in System Settings → Keyboard → Keyboard Shortcuts → App Shortcuts if it interferes with AeroSpace navigation.
+- **Vivaldi** is installed through Homebrew when missing. The [Vivaldi snapshot](vivaldi/settings-snapshot.json) records selected appearance settings and shortcuts for reference. Setup installs the browser only. To restore the saved Hide Others shortcut (`Cmd+Option+Shift+Up`), use System Settings → Keyboard → Keyboard Shortcuts → App Shortcuts.
 
 ### Rex shortcuts
 
@@ -107,3 +107,11 @@ done
 shellcheck setup.sh tests/*.sh codex/scripts/*.sh
 bash tests/run_setup_tests.sh
 ```
+
+## TODO
+
+- [ ] Rewrite this README myself.
+- [ ] Set up Tailscale.
+- [ ] Update and expand my Codex skills.
+- [ ] Add vim up and down to change sessions.
+- [ ] Add aerospace config for reminders and calendar.

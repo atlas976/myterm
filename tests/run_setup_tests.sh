@@ -52,6 +52,7 @@ case "$1" in
                 tree-sitter-cli) ln -s /usr/bin/true "$TEST_DIR/bin/tree-sitter" ;;
                 zoxide) ln -s /usr/bin/true "$TEST_DIR/bin/zoxide" ;;
                 karabiner-elements) ln -s /usr/bin/true "$TEST_DIR/bin/karabiner_cli" ;;
+                codex) ln -s /usr/bin/true "$TEST_DIR/bin/codex" ;;
                 *) touch "$TEST_DIR/installed/$package" ;;
             esac
         done
@@ -72,7 +73,11 @@ run_setup() {
 echo "TEST: dry run leaves home and packages untouched"
 run_setup "$TEST_DIR/dry" "" --dry-run > "$TEST_DIR/dry.log"
 grep -Fq 'Would run: brew install tree-sitter-cli zoxide zsh-autosuggestions' "$TEST_DIR/dry.log"
-grep -Fq 'Would run: brew install --cask karabiner-elements font-meslo-lg-nerd-font' "$TEST_DIR/dry.log"
+expected_casks='  -> Would run: brew install --cask karabiner-elements codex font-meslo-lg-nerd-font'
+if [ ! -d /Applications/Vivaldi.app ]; then
+    expected_casks="$expected_casks vivaldi"
+fi
+grep -Fxq "$expected_casks" "$TEST_DIR/dry.log"
 test ! -e "$TEST_DIR/dry"
 test ! -e "$TEST_DIR/brew.log"
 
