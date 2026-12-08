@@ -70,9 +70,9 @@ run = ['move-node-to-workspace 1']
 if.app-id = 'com.apple.Passwords'
 run = ['move-node-to-workspace 1']
 
-# Ghostty: route to workspace 3 as a floating window
+# Rex: route to workspace 3 as a floating window
 [[on-window-detected]]
-if.app-id = 'com.mitchellh.ghostty'
+if.app-id = 'com.superlogical.rex'
 run = ['layout floating', 'move-node-to-workspace 3']
 # run = ['move-node-to-workspace 3', 'fullscreen']
 

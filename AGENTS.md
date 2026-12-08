@@ -2,12 +2,11 @@
 
 ## Repository Scope
 
-This repository is a personal dotfiles and bootstrap environment for terminal-first development on macOS and Linux. Keep changes focused on configuration files, setup scripts, documentation, and Codex workflow files.
+This repository is a personal dotfiles and bootstrap environment for terminal-first development on macOS. Keep changes focused on configuration files, setup scripts, documentation, and Codex workflow files.
 
 ## Platform Boundaries
 
-- AeroSpace and Karabiner are macOS-only.
-- i3 is Linux-only.
+- Keep setup macOS-only.
 - Do not replace package managers, shells, terminal apps, window managers, or editor foundations without explicit user approval.
 
 ## Verification
