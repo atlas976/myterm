@@ -57,6 +57,7 @@ Setup prints progress and errors in the terminal.
 | 3 | Rex |
 | 4 | Spotify |
 | 5 | Other windows |
+| 6 | Reminders (left) and Calendar (right), tiled side by side |
 
 Vorssaint utility windows float on the current workspace.
 
@@ -114,4 +115,4 @@ bash tests/run_setup_tests.sh
 - [ ] Set up Tailscale.
 - [ ] Update and expand my Codex skills.
 - [ ] Add vim up and down to change sessions.
-- [ ] Add aerospace config for reminders and calendar.
+- [x] Add aerospace config for reminders and calendar.

@@ -119,6 +119,25 @@ run = ['move-node-to-workspace 2', 'layout accordion', 'move right', 'move right
 if.app-id = 'com.spotify.client'
 run = ['move-node-to-workspace 4']
 
+# Reminders and Calendar: tile side by side on workspace 6 in either launch order
+[[on-window-detected]]
+if.app-id = 'com.apple.reminders'
+run = [
+    'move-node-to-workspace 6',
+    'layout tiling',
+    'layout h_tiles',
+    'move --boundaries-action stop left',
+]
+
+[[on-window-detected]]
+if.app-id = 'com.apple.iCal'
+run = [
+    'move-node-to-workspace 6',
+    'layout tiling',
+    'layout h_tiles',
+    'move --boundaries-action stop right',
+]
+
 # Vorssaint: keep utility windows floating on the current workspace
 [[on-window-detected]]
 if.app-id = 'com.vorssaint.utils'
