@@ -114,6 +114,6 @@ bash tests/run_setup_tests.sh
 
 - [ ] Rewrite this README myself.
 - [ ] Set up Tailscale.
-- [ ] Update and expand my Codex skills.
+- [x] Update and expand my Codex skills.
 - [x] Add vim up and down to change sessions.
 - [x] Add aerospace config for reminders and calendar.
