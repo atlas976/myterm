@@ -1,5 +1,7 @@
 rex.bind("cmd+alt+h", "client.tab.previous")
 rex.bind("cmd+alt+l", "client.tab.next")
+rex.bind("cmd+alt+j", "session.next")
+rex.bind("cmd+alt+k", "session.previous")
 rex.bind("cmd+alt+shift+p", "client.palette.toggle")
 rex.bind("cmd+shift+t", "client.tab.close")
 

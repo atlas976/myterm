@@ -38,6 +38,7 @@ Setup prints progress and errors in the terminal.
 | Shortcut | Action |
 | --- | --- |
 | `Cmd+Option+H/L` | Switch to the previous or next tab. |
+| `Cmd+Option+J/K` | Switch to the next or previous session. |
 | `Cmd+Shift+T` | Close the current tab. |
 | `Ctrl+Cmd+T` | Split the current pane using Rex's automatic direction. |
 | `Ctrl+Cmd+Shift+H/J/K/L` | Move the current pane left, down, up, or right. |
@@ -114,5 +115,5 @@ bash tests/run_setup_tests.sh
 - [ ] Rewrite this README myself.
 - [ ] Set up Tailscale.
 - [ ] Update and expand my Codex skills.
-- [ ] Add vim up and down to change sessions.
+- [x] Add vim up and down to change sessions.
 - [x] Add aerospace config for reminders and calendar.
